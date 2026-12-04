@@ -1,0 +1,15 @@
+# Build artifacts
+/bin/
+/dist/
+*.so
+*.dylib
+*.dll
+*.h
+*.zip
+checksums.txt
+
+# Local state / IDE
+*-state.json
+.DS_Store
+.idea/
+.vscode/

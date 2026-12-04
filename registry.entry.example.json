@@ -1,0 +1,21 @@
+{
+  "id": "smooth-quota-cpa",
+  "name": "Smooth Quota CPA",
+  "description": "Smoothly pace OpenAI Codex 7-day weekly quotas across per-account 24h slots via scheduler soft-blocking, with an embedded management UI for +1d quota boosts and per-account exclusions.",
+  "author": "SuperMalow",
+  "version": "0.1.0",
+  "repository": "https://github.com/SuperMalow/smooth-quota-cpa",
+  "homepage": "https://github.com/SuperMalow/smooth-quota-cpa",
+  "license": "Apache-2.0",
+  "tags": ["codex", "quota", "scheduler", "pacing"],
+  "locales": {
+    "zh-CN": {
+      "name": "平滑周限调度 (Smooth Quota)",
+      "description": "面向 CLIProxyAPI 的 Codex 7 天周限平滑调度插件：按每账号独立 24h 槽与 5/6/7 天/自定义权重自动调度层软屏蔽，内置独立管理面板支持 +1 天加额、单账号免控与按需上游刷新。",
+      "tags": ["codex", "配额平滑", "调度器", "防风控"]
+    }
+  },
+  "install": {
+    "type": "github-release"
+  }
+}
